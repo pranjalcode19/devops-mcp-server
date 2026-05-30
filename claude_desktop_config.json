@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "devops-mcp-server": {
+      "command": "python3",
+      "args": ["/path/to/devops-mcp-server/server.py"],
+      "env": {
+        "CHROMA_PATH": "/path/to/devops-mcp-server/vectordb"
+      }
+    }
+  }
+}
